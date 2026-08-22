@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Headphones",
+    "price": 2499,
+    "category": "Electronics",
+    "image": "/wireless-headphone.jpg",
+    "description": "High quality wireless headphones with clear sound."
+  },
+  {
+    "id": 2,
+    "name": "Smart Watch",
+    "price": 3999,
+    "category": "Electronics",
+    "image": "/smart-watch.jpg",
+    "description": "Smart watch with fitness and health tracking features."
+  },
+  {
+    "id": 3,
+    "name": "Casual T-Shirt",
+    "price": 799,
+    "category": "Fashion",
+    "image": "/casual-tshirt.jpg",
+    "description": "Comfortable cotton t-shirt for everyday use."
+  },
+  {
+    "id": 4,
+    "name": "Travel Backpack",
+    "price": 1499,
+    "category": "Accessories",
+    "image": "/travel.backpack.jpg",
+    "description": "Stylish and spacious backpack for travel and daily use."
+  },
+  {
+    "id": 5,
+    "name": "Travel Backpack",
+    "price": 1499,
+    "category": "Accessories",
+    "image": "/travel.backpack.jpg",
+    "description": "Stylish and spacious backpack for travel and daily use."
+  },
+  {
+    "id": 6,
+    "name": "Wireless Headphones",
+    "price": 2499,
+    "category": "Electronics",
+    "image": "/wireless-headphone.jpg",
+    "description": "High quality wireless headphones with clear sound."
+  },
+  {
+    "id": 7,
+    "name": "Smart Watch",
+    "price": 3999,
+    "category": "Electronics",
+    "image": "/smart-watch.jpg",
+    "description": "Smart watch with fitness and health tracking features."
+  },
+  {
+    "id": 8,
+    "name": "Casual T-Shirt",
+    "price": 799,
+    "category": "Fashion",
+    "image": "/casual-tshirt.jpg",
+    "description": "Comfortable cotton t-shirt for everyday use."
+  },
+  {
+    "id": 9,
+    "name": "Travel Backpack",
+    "price": 1499,
+    "category": "Accessories",
+    "image": "/travel.backpack.jpg",
+    "description": "Stylish and spacious backpack for travel and daily use."
+  }
+]
